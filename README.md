@@ -44,6 +44,7 @@ I like turning fiddly manual processes into tools, and [writing](https://tessie4
 ### ✍️ Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How AI models are served](https://tessie475.hashnode.dev/how-ai-models-are-served)
 - [Multiple GitHub Accounts on One Machine in Two Commands](https://tessie475.hashnode.dev/multiple-github-accounts-on-one-machine-in-two-commands)
 - [Ansible 101: A beginners guide to Ansible](https://tessie475.hashnode.dev/ansible-101-a-beginners-guide-to-ansible)
 - [How to setup and configure a private Docker Registry](https://tessie475.hashnode.dev/how-to-setup-and-configure-a-private-docker-registry)
