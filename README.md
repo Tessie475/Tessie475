@@ -15,7 +15,8 @@ I like turning fiddly manual processes into tools, and [writing](https://tessie4
 
 - 😄 Pronouns: she/her
 
-- 🌱 Learning Go and cloud security
+- 🌱 Exploring AI infrastructure as a DevOps engineer: how models are served on GPUs and Kubernetes (vLLM, llm-d), and how to secure it
+- 🔭 Latest project: [infer-calc](https://github.com/Tessie475/infer-calc), which sizes an AI model on a GPU before you pay for one ([try it](https://tessie475.github.io/infer-calc/))
 - 💬 Ask me about Kubernetes, Argo CD, Terraform, GitHub Actions and ISO 27001
 - 📜 Certified Kubernetes Administrator (CKA) and ISO 27001 Lead Implementer
 - ⚡ Fun fact: when I'm not in a terminal, I'm reading fiction or playing games
